@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-style-mode" content="1">
+    <meta name="description" content="Learn about Humanity Empire Group, a pan-African technology, innovation and social impact conglomerate building platforms for Africa's digital future.">
+    <meta name="keywords" content="about Humanity Empire Group, HEG, Africa innovation group, technology conglomerate, social impact Africa">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://humanityempiregroup.com/about.php">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Humanity Empire Group | Pan-African Innovation Group">
+    <meta property="og:description" content="Discover HEG's mission, sectors and impact across digital platforms, enterprise systems and social innovation.">
+    <meta property="og:url" content="https://humanityempiregroup.com/about.php">
+    <meta property="og:image" content="https://humanityempiregroup.com/assets/images/logo/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Humanity Empire Group | Pan-African Innovation Group">
+    <meta name="twitter:description" content="Discover HEG's mission, sectors and impact across digital platforms, enterprise systems and social innovation.">
+    <meta name="twitter:image" content="https://humanityempiregroup.com/assets/images/logo/logo.png">
+
+    <title>About Humanity Empire Group | Pan-African Innovation Group</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
+    <!-- CSS ============================================ -->
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet">
+    <!-- google fonts end-->
+
+    <link href="assets/css/vendor/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/plugins/animation.css" rel="stylesheet">
+    <link href="assets/css/plugins/feature.css" rel="stylesheet">
+    <link href="assets/css/plugins/magnify.min.css" rel="stylesheet">
+    <link href="assets/css/plugins/slick.css" rel="stylesheet">
+    <link href="assets/css/plugins/slick-theme.css" rel="stylesheet">
+    <link href="assets/css/plugins/lightbox.css" rel="stylesheet">
+    <link href="assets/css/plugins/odometer.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/stylea3ca.css?v=4.2.9">
+</head>
+
+<body class="active-light-mode onepage">
+    <main class="page-wrapper">
+        <?php include 'header.php'; ?>
+
+
+        <!-- Srart About Area  -->
+        <div class="about-area about-style-4 tmp-section-gapBottom" id="about">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-5">
+                        <div class="thumbnail-about-8">
+                            <div class="large-image  invers-anime">
+                                <img src="assets/images/about/about-10.jpg" alt="" loading="lazy">
+                            </div>
+                            <div class="small-iamge-area images-left-right-float">
+                                <img src="assets/images/about/about-12.png" alt="" loading="lazy">
+                                <div class="video-icon">
+                                    <a class="tmp-btn rounded-player popup-video" href="https://www.youtube.com/watch?v=9PUaKhg9IL4">
+                                        <span><i class="feather-play"></i></span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7 pl--60 pl_md--10 pl_sm--10 mt_md--30 mt_sm--30">
+                        <div class="about-wrapper-8">
+                            <div class="tmp-section-title-border text-start">
+                                <div class="pres-line-separator-wrapper text-start mb--10">
+                                    <span class="subtitle">
+                            <span class="number">03</span>
+                                    <span class="subtitle-text">About Us</span>
+                                    </span>
+                                    <div class="line-separator line-right"></div>
+                                </div>
+                                <h2 class="title w-700 tmp-title-split">Who <span class="theme-gradient">We</span> Are </h2>
+                            </div>
+                            <p class="discription">
+                            Humanity Empire Group (HEG) is a pan-African innovation, technology and social impact conglomerate developing breakthrough platforms that transform how people connect, work, travel, trade, learn, transact, create, organise, and solve real-life problems.
+                            </p>
+                            <p class="subtitle-text"> Humanity Empire Group is a multi-sector technology and innovation powerhouse operating across:</p>
+                            <ul class="tmp-list-item-half">
+                                <li>
+                                    <div class="icon">
+                                        <svg version="1.1" id="fi_263115" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+                                            <g>
+                                                <g>
+                                                    <path d="M506.555,208.064L263.859,30.367c-4.68-3.426-11.038-3.426-15.716,0L5.445,208.064
+c-5.928,4.341-7.216,12.665-2.875,18.593s12.666,7.214,18.593,2.875L256,57.588l234.837,171.943c2.368,1.735,5.12,2.57,7.848,2.57
+c4.096,0,8.138-1.885,10.744-5.445C513.771,220.729,512.483,212.405,506.555,208.064z"></path>
+                                                </g>
+                                            </g>
+                                            <g>
+                                                <g>
+                                                    <path d="M442.246,232.543c-7.346,0-13.303,5.956-13.303,13.303v211.749H322.521V342.009c0-36.68-29.842-66.52-66.52-66.52
+s-66.52,29.842-66.52,66.52v115.587H83.058V245.847c0-7.347-5.957-13.303-13.303-13.303s-13.303,5.956-13.303,13.303v225.053
+c0,7.347,5.957,13.303,13.303,13.303h133.029c6.996,0,12.721-5.405,13.251-12.267c0.032-0.311,0.052-0.651,0.052-1.036v-128.89
+c0-22.009,17.905-39.914,39.914-39.914s39.914,17.906,39.914,39.914v128.89c0,0.383,0.02,0.717,0.052,1.024
+c0.524,6.867,6.251,12.279,13.251,12.279h133.029c7.347,0,13.303-5.956,13.303-13.303V245.847
+C455.549,238.499,449.593,232.543,442.246,232.543z"></path>
+                                                </g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                        </svg>
+                                    </div>
+                                    Digital Platforms
+                                </li>
+                                <li>
+                                    <div class="icon">
+                                        <svg id="fi_3167211" height="512" viewBox="0 0 64 64" width="512" xmlns="http://www.w3.org/2000/svg" data-name="line copy">
+                                            <path d="m32 37a1 1 0 0 0 1-1v-6a1 1 0 0 0 -2 0v6a1 1 0 0 0 1 1z"></path>
+                                            <path d="m22.4658 36.5957a1 1 0 0 0 1.8477-.7656l-1.148-2.7715a1 1 0 1 0 -1.8476.7656z"></path>
+                                            <path d="m8.0581 48.165 2.772 1.1485a1 1 0 0 0 .7656-1.8477l-2.772-1.1484a1 1 0 0 0 -.7656 1.8476z"></path>
+                                            <path d="m52.7876 49.39a.9991.9991 0 0 0 .3823-.0761l2.772-1.1485a1 1 0 0 0 -.7656-1.8476l-2.772 1.1484a1 1 0 0 0 .3833 1.9238z"></path>
+                                            <path d="m40.8345 33.0586-1.148 2.7714a1 1 0 0 0 1.8477.7656l1.1479-2.7715a1 1 0 0 0 -1.8476-.7656z"></path>
+                                            <path d="m16.4438 42.8574a1 1 0 0 0 1.4141-1.414l-4.2427-4.2422a1 1 0 0 0 -1.414 1.414z"></path>
+                                            <path d="m51.7988 37.2012a.9994.9994 0 0 0 -1.414 0l-4.2427 4.2422a1 1 0 1 0 1.4141 1.414l4.2426-4.2422a.9994.9994 0 0 0 0-1.414z"></path>
+                                            <path d="m60 56h-11.0507a16.9775 16.9775 0 0 0 -33.8986 0h-11.0507a1 1 0 0 0 0 2h56a1 1 0 0 0 0-2zm-42.9493 0a14.9815 14.9815 0 0 1 29.8986 0z"></path>
+                                            <path d="m55 61h-46a1 1 0 0 0 0 2h46a1 1 0 0 0 0-2z"></path>
+                                            <path d="m50.5 27a13.5 13.5 0 1 0 -13.5-13.5 13.5155 13.5155 0 0 0 13.5 13.5zm0-25a11.5 11.5 0 1 1 -11.5 11.5 11.5128 11.5128 0 0 1 11.5-11.5z"></path>
+                                            <circle cx="50.5" cy="5.002" r="1"></circle>
+                                            <circle cx="50.5" cy="21.999" r="1"></circle>
+                                            <circle cx="42" cy="13.5" r="1"></circle>
+                                            <circle cx="59" cy="13.5" r="1"></circle>
+                                            <circle cx="43.14" cy="9.252" r="1"></circle>
+                                            <circle cx="57.86" cy="17.75" r="1"></circle>
+                                            <circle cx="46.25" cy="20.862" r="1"></circle>
+                                            <circle cx="54.75" cy="6.14" r="1"></circle>
+                                            <circle cx="43.14" cy="17.75" r="1"></circle>
+                                            <circle cx="57.86" cy="9.252" r="1"></circle>
+                                            <circle cx="54.75" cy="20.862" r="1"></circle>
+                                            <circle cx="46.25" cy="6.14" r="1"></circle>
+                                            <path d="m49.6426 14.0146 2 3.3335a1 1 0 1 0 1.7148-1.0293l-1.8574-3.0958v-4.723a1 1 0 0 0 -2 0v5h.017a.9729.9729 0 0 0 .1256.5146z"></path>
+                                        </svg>
+                                    </div>
+                                    Fintech
+                                </li>
+                                <li>
+                                    <div class="icon">
+                                        <svg version="1.1" id="fi_36447" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="31.559px" height="31.559px" viewBox="0 0 31.559 31.559" style="enable-background:new 0 0 31.559 31.559;" xml:space="preserve">
+                                            <g>
+                                                <g>
+                                                    <path d="M16.646,16.945c0.959-0.457,1.272-1.801,0.702-2.995c-0.571-1.198-1.812-1.801-2.771-1.344
+c-0.959,0.457-1.272,1.801-0.701,2.999C14.447,16.801,15.688,17.404,16.646,16.945z"></path>
+                                                    <path d="M19.52,9.796c0.922,5.771-3.185,10.097-3.185,10.097s-3.386-5.729-9.08-7.458c11.076,8.099,4.772,18.196,4.772,18.196
+h3.206C15.234,30.631,22.686,17.77,19.52,9.796z"></path>
+                                                    <path d="M13.269,10.455c-0.062-0.092-0.125-0.19-0.188-0.298c-0.293-0.506-0.427-0.976-0.427-0.976s0.338,0.354,0.631,0.857
+c0.061,0.107,0.114,0.212,0.163,0.312c0.046-0.241,0.1-0.736-0.134-1.144c-0.323-0.559-1.067-0.733-1.067-0.733
+s-0.222,0.732,0.101,1.292C12.582,10.173,13.038,10.374,13.269,10.455z"></path>
+                                                    <path d="M20.622,14.7c0.186,0.16,0.588,0.454,1.057,0.454c0.646,0,1.168-0.559,1.168-0.559s-0.521-0.558-1.168-0.558
+c-0.469,0-0.871,0.294-1.057,0.454c0.111-0.008,0.227-0.014,0.352-0.014c0.584,0,1.061,0.116,1.061,0.116
+s-0.477,0.118-1.061,0.117C20.848,14.715,20.733,14.708,20.622,14.7z"></path>
+                                                    <path d="M18.276,10.04c0.291-0.506,0.631-0.859,0.631-0.859s-0.135,0.472-0.428,0.978c-0.062,0.106-0.125,0.206-0.189,0.298
+c0.234-0.081,0.689-0.283,0.922-0.688c0.324-0.561,0.104-1.294,0.104-1.294s-0.746,0.177-1.068,0.734
+c-0.234,0.406-0.182,0.9-0.135,1.144C18.159,10.252,18.213,10.147,18.276,10.04z"></path>
+                                                    <path d="M15.519,6.994c0-1.301,0.261-2.354,0.261-2.354s0.262,1.055,0.262,2.354c0,0.275-0.013,0.535-0.033,0.781
+c0.358-0.413,1.011-1.308,1.011-2.352c0-1.436-1.24-2.599-1.24-2.599s-1.24,1.163-1.24,2.599c0,1.044,0.653,1.938,1.01,2.352
+C15.532,7.529,15.519,7.27,15.519,6.994z"></path>
+                                                    <path d="M7.217,11.084c0.905,0.522,2.005,0.403,2.542,0.3c-0.222-0.104-0.455-0.226-0.692-0.362
+c-1.126-0.649-1.908-1.402-1.908-1.402s1.043,0.3,2.169,0.95c0.238,0.138,0.457,0.278,0.661,0.419
+c-0.178-0.518-0.625-1.53-1.531-2.052C7.216,8.218,5.588,8.71,5.588,8.71S5.974,10.367,7.217,11.084z"></path>
+                                                    <path d="M24.342,18.107c-0.904-0.521-2.004-0.404-2.541-0.301c0.223,0.105,0.455,0.227,0.693,0.363
+c1.125,0.65,1.908,1.402,1.908,1.402s-1.043-0.299-2.17-0.949c-0.238-0.139-0.457-0.279-0.66-0.42
+c0.178,0.518,0.625,1.529,1.529,2.051c1.242,0.719,2.871,0.227,2.871,0.227S25.584,18.824,24.342,18.107z"></path>
+                                                    <path d="M9.987,18.205c-0.204,0.139-0.422,0.279-0.66,0.418c-1.126,0.648-2.17,0.951-2.17,0.951s0.782-0.754,1.908-1.404
+c0.239-0.139,0.471-0.256,0.693-0.363c-0.536-0.104-1.638-0.223-2.542,0.301c-1.243,0.717-1.631,2.373-1.631,2.373
+s1.628,0.492,2.871-0.225C9.362,19.732,9.809,18.721,9.987,18.205z"></path>
+                                                    <path d="M21.573,10.985c0.203-0.139,0.422-0.279,0.662-0.417c1.125-0.65,2.168-0.95,2.168-0.95s-0.781,0.753-1.908,1.402
+c-0.238,0.138-0.471,0.258-0.691,0.362c0.535,0.104,1.637,0.224,2.539-0.3c1.244-0.718,1.631-2.374,1.631-2.374
+s-1.627-0.491-2.869,0.227C22.198,9.457,21.75,10.469,21.573,10.985z"></path>
+                                                    <path d="M10.941,6.831c-0.186-0.273-0.375-0.567-0.56-0.887C9.509,4.436,9.106,3.036,9.106,3.036s1.01,1.048,1.881,2.56
+c0.185,0.318,0.344,0.629,0.486,0.928c0.14-0.719,0.299-2.194-0.401-3.406C10.11,1.451,7.89,0.931,7.89,0.931
+S7.231,3.113,8.193,4.779C8.893,5.992,10.251,6.591,10.941,6.831z"></path>
+                                                    <path d="M20.62,22.361c0.186,0.273,0.377,0.566,0.561,0.885c0.873,1.514,1.275,2.91,1.275,2.91s-1.01-1.049-1.883-2.559
+c-0.184-0.32-0.344-0.631-0.486-0.928c-0.137,0.719-0.297,2.191,0.402,3.404c0.963,1.666,3.182,2.188,3.182,2.188
+s0.662-2.184-0.301-3.85C22.668,23.199,21.311,22.6,20.62,22.361z"></path>
+                                                    <path d="M5.588,14.947c-1.743,0-3.156-0.352-3.156-0.352s1.413-0.352,3.156-0.352c0.37,0,0.719,0.02,1.048,0.044
+c-0.553-0.48-1.751-1.356-3.153-1.356C1.56,12.932,0,14.595,0,14.595s1.561,1.664,3.483,1.663c1.401,0,2.599-0.875,3.152-1.354
+C6.306,14.929,5.956,14.947,5.588,14.947z"></path>
+                                                    <path d="M28.077,12.935c-1.4,0-2.598,0.872-3.152,1.354c0.33-0.025,0.68-0.044,1.047-0.043c1.744,0,3.156,0.351,3.156,0.351
+s-1.412,0.352-3.154,0.352c-0.369,0-0.719-0.019-1.049-0.043c0.553,0.479,1.752,1.354,3.152,1.354
+c1.924,0,3.482-1.661,3.482-1.661S29.999,12.933,28.077,12.935z"></path>
+                                                    <path d="M10.988,23.598c-0.872,1.51-1.882,2.559-1.882,2.559s0.402-1.4,1.274-2.91c0.186-0.318,0.375-0.611,0.562-0.887
+c-0.692,0.24-2.05,0.84-2.75,2.053c-0.963,1.666-0.303,3.85-0.303,3.85s2.221-0.52,3.183-2.186
+c0.701-1.213,0.542-2.689,0.403-3.406C11.33,22.967,11.171,23.275,10.988,23.598z"></path>
+                                                    <path d="M20.573,5.593c0.871-1.51,1.881-2.558,1.881-2.558s-0.402,1.399-1.275,2.908c-0.184,0.317-0.373,0.613-0.559,0.886
+c0.691-0.239,2.049-0.839,2.748-2.051c0.963-1.666,0.303-3.851,0.303-3.851s-2.219,0.521-3.182,2.187
+c-0.703,1.213-0.543,2.688-0.404,3.406C20.229,6.225,20.387,5.914,20.573,5.593z"></path>
+                                                </g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                            <g>
+                                            </g>
+                                        </svg>
+                                    </div>
+                                    Mobility & Logistics
+                                </li>
+                                <li>
+                                    <div class="icon">
+                                        <svg id="fi_18502262" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1">
+                                            <path d="m320.72 191.29a91.52 91.52 0 1 0 0 129.43 91.53 91.53 0 0 0 0-129.43zm-64.72-46.58a111.3 111.3 0 1 1 -111.3 111.29 111.3 111.3 0 0 1 111.3-111.29zm-100.22-89.47a477.65 477.65 0 0 0 95.52-38 9.88 9.88 0 0 1 9.3-.06 477.29 477.29 0 0 0 95.62 38.08 500 500 0 0 0 102.53 17.11 9.86 9.86 0 0 1 9.91 9.88v122.51.07c-.73 75.26-18.37 136.17-53.26 184.25s-86.87 83.07-156.23 106.38a9.79 9.79 0 0 1 -6.26 0c-69.36-23.31-121.31-58.27-156.23-106.38-34.79-47.88-52.42-108.49-53.29-183.31a8.44 8.44 0 0 1 0-1v-122.52a9.87 9.87 0 0 1 9.28-9.85 500.05 500.05 0 0 0 103.11-17.16zm100.22-18.24c60.35 31.13 125.32 49.07 192.89 54.42v113.34c-.71 70.92-17.12 128-49.56 172.73-31.92 44-79.6 76.26-143.37 98.21-63.77-21.95-111.45-54.23-143.37-98.21-32.29-44.55-48.69-101.41-49.51-171.99 0-.24 0-.49 0-.74v-113.32c67.6-5.35 132.57-23.29 192.92-54.44zm35.45 181a9.86 9.86 0 0 1 14.44 13.44l-58.27 62.67a9.85 9.85 0 0 1 -15-.61l-26.62-29.5a9.84 9.84 0 1 1 14.6-13.21l19.85 21.93z" fill-rule="evenodd"></path>
+                                        </svg>
+                                    </div>
+
+                                    Enterprise Systems
+                                </li>
+                                <li>
+                                    <div class="icon">
+                                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none">
+                                            <path d="M22 10L12 5L2 10L12 15L22 10Z"
+                                                  stroke="currentColor" stroke-width="2"
+                                                  stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M6 12V16.5C6 17.88 8.69 19 12 19C15.31 19 18 17.88 18 16.5V12"
+                                                  stroke="currentColor" stroke-width="2"
+                                                  stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                
+                                    Education & Workforce
+                                </li>
+                                
+                                <li>
+                                    <div class="icon">
+                                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none">
+                                            <path d="M6 8L4 20H20L18 8H6Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M9 8V6A3 3 0 0 1 15 6V8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                
+                                    Marketplaces
+                                </li>
+                                
+                            </ul>
+                          
+                            <a href="/" class="tmp-btn btn-primary">Our Platforms</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End About Area  -->
+
+
+   
+
+
+   
+
+        <!-- appoinment area start -->
+        <div class="inv-appoinment-area-start tmp-section-gapBottom" id="contactus">
+            <div class="container">
+                <div class="row mb--20">
+                    <div class="col-lg-12">
+                        <div class="tmp-section-title-border text-center" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+                            <div class="pres-line-separator-wrapper text-center mb--10">
+                                <div class="line-separator line-left"></div>
+                                <span class="subtitle">
+                                <span class="number">03</span>
+                                <span class="subtitle-text">Appointment</span>
+                                </span>
+                                <div class="line-separator line-right"></div>
+                            </div>
+                            <h2 class="title w-700 tmp-title-split">Book An Appointment</h2>
+                            <p class="description b1 tmp-title-split-p">Easily book an appointment with us <br> and we will be glad to show you how we make impact.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-5">
+
+                    <div class="col-lg-5 mt_md--30 mt_sm--30">
+                        <div class="aapoiment-left-area-thumbnail">
+                            <img src="assets/images/appoinment/01.jpg" alt="appointment">
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <form class="contact-form-1 appoinment-form-wrapper tmponhover tmp-dynamic-form" id="contact-form" method="POST" action="  ">
+                            <div class="form-group-wrapper">
+                                <div class="form-group tmponhover">
+                                    <input type="text" name="contact-name" id="contact-name" placeholder="Your Name" required>
+                                </div>
+                                <div class="form-group tmponhover">
+                                    <input type="tel" name="contact-phone" id="contact-phone" placeholder="Phone Number">
+                                </div>
+                            </div>
+                            <div class="form-group tmponhover">
+                                <input type="email" id="contact-email" name="contact-email" placeholder="Your Email" required>
+                            </div>
+
+                            <div class="form-group tmponhover">
+                                <input type="text" id="subject" name="subject" placeholder="Your Subject">
+                            </div>
+
+                            <div class="form-group tmponhover">
+                                <textarea name="contact-message" id="contact-message" placeholder="Your Message"></textarea>
+                            </div>
+
+                            <div class="form-group tmponhover">
+                                <button name="submit" type="submit" id="submit" class="btn-default btn-large tmp-btn" style="width: 100%;">
+                                    <span>Submit Now</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- appoinment area end -->
+
+
+    
+
+        <!-- cta modern style -->
+        <div class="cta-main-wrapper bg-cta-modern bg_image jarallax large-height" data-speed=".8" data-black-overlay="8">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="call-to-action-modern-wrapper">
+                            <h2 class="title">
+                                Let's discuss about <br>
+                                <span class="header-caption">
+                            <span class="cd-headline zoom">
+                                <span class="cd-words-wrapper">
+                                    <b class="is-visible theme-gradient">Creating Jobs.</b>
+                                    <b class="is-hidden theme-gradient">Empowerment.</b>
+                                    <b class="is-hidden theme-gradient">growing revenue.</b>
+                                </span>
+                                </span>
+                                </span>
+                            </h2>
+                            <div class="right-wrapper mb--80 mb_sm--0">
+                                <p>
+                                    Looking for partnership? <br> <a href="#">info@humanityempiregroup.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- cta modern style end -->
+
+        <!-- Start Footer Area  -->
+        <footer class="tmp-footer footer-style-default variation-two position-relative">
+            <div class="footer-top pt--0">
+                <div class="container pb--80">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="footer-message-and-form">
+                                
+                                <div class="footer-form-wrap">
+
+                                    <h4>Keep up to date with <a href="#">Humanity Empire Group</a></h4>
+
+                                    <p>with our regular newsletters</p>
+
+                                    <form id="#" action="#">
+                                        <div class="input-group tmponhover">
+                                            <input type="email" placeholder="Email Here" required>
+                                        </div>
+                                        <button class="tmp-btn btn-primary">SUBSCRIBE</button>
+                                    </form>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="tmp-footer-widget">
+                                <div class="logo">
+                                    <a href="#">
+                                        <img class="logo-light" src="assets/images/logo/logo.png" alt="Corporate Logo">
+                                        <img class="logo-dark" src="assets/images/logo/logo-dark.png" alt="Corporate Logo">
+                                    </a>
+                                </div>
+                                <p class="subtitle mt--30">Humanity Empire Group (HEG) is a pan-African innovation, technology and social impact conglomerate developing breakthrough platforms that transform how people connect, work, travel, trade, learn, transact, create, organise, and solve real-life problems.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 col-sm-6 col-12">
+                            <div class="tmp-footer-widget">
+                                <h4 class="title">Company</h4>
+                                <div class="inner">
+                                    <ul class="footer-link link-hover">
+                                        <li><a href="/about.php">About</a></li>
+                                        <li><a href="/#project">Ecosystem</a></li>
+                                        <li><a href="/terms.php">Terms</a></li>
+                                        <li><a href="/privacy.php">Privacy</a></li>
+                                      
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 col-sm-6 col-12">
+                            <div class="tmp-footer-widget">
+                                <h4 class="title">Quick Menu</h4>
+                                <div class="inner">
+                                    <ul class="footer-link link-hover">
+                                        <li><a href="/contact.php">Contact</a></li>
+                                        <li><a href="/#service">Services</a></li>
+                                       
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="tmp-footer-widget">
+                                <h4 class="title">Stay With Us.</h4>
+                                <div class="inner">
+                                    <h6 class="subtitle">Follow us on all our social media</h6>
+                                    <ul class="social-icon social-default justify-content-start">
+                                        <li><a href="https://www.facebook.com/">
+                                                <i class="feather-facebook"></i>
+                                            </a>
+                                        </li>
+                                        <li><a href="https://www.twitter.com/">
+                                                <i class="feather-twitter"></i>
+                                            </a>
+                                        </li>
+                                        <li><a href="https://www.instagram.com/">
+                                                <i class="feather-instagram"></i>
+                                            </a>
+                                        </li>
+                                        <li><a href="https://www.linkedin.com/">
+                                                <i class="feather-linkedin"></i>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-line-animatoin-area-global"></div>
+            </div>
+            <!-- Start Copy Right Area  -->
+            <div class="copyright-area copyright-style-one">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6 col-md-8 col-sm-12 col-12">
+                            <div class="copyright-left">
+                                <ul class="ft-menu link-hover">
+                                    <li>
+                                        <a href="#">Partnerships</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Investments</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Media</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Government Engagement</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-4 col-sm-12 col-12">
+                            <div class="copyright-right text-center text-lg-end">
+                                <p class="copyright-text">All Right © Humanity Empire Group <span id="year"></span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- End Copy Right Area  -->
+            <div class="shape-area wow move-right" data-wow-offset="250">
+                <img src="assets/images/shape/02.png" alt="consulting_business">
+            </div>
+        </footer>
+        <!-- End Footer Area  -->
+
+
+    </main>
+
+    <!-- All Scripts  -->
+
+    <!-- pre loader start -->
+
+    <!-- <div id="inverweb-load">
+    <span class="loader"></span>
+</div> -->
+
+    <!-- pre loader end -->
+
+
+ 
+
+
+    <div id="anywhere-home" class="">
+    </div>
+
+
+    <div class="tmp-search-input-area">
+        <div class="container">
+            <div class="search-input-inner">
+                <form action="#" class="input-div tmponhover">
+                    <input id="searchInput1" class="search-input" type="text" placeholder="🔎 Search products, topics, or #tags" required>
+                    <button>
+                        <!-- <img src="assets/images/icons/search.svg" alt=""> -->
+                        <i class="feather-search"></i>
+                    </button>
+                </form>
+              
+              
+            </div>
+        </div>
+        <div id="close" class="search-close-icon tmponhover">
+            <img src="assets/images/icons/close.png" alt="">
+        </div>
+    </div>
+
+    <!-- 
+<div class="mouse-cursor cursor-outer"></div>
+<div class="mouse-cursor cursor-inner"></div> -->
+
+    <div class="scrollbar-v show-on-scroll"></div>
+    <div class="float-text show-on-scroll">
+        <span><a href="#">Scroll to top</a></span>
+    </div>
+
+
+    <!-- sidebar desktop -->
+    <div class="inverweb-side-bar-close">
+        <div class="shape-right-top">
+            <img src="assets/images/banner/shape-it-1.svg" alt="">
+        </div>
+        <button class="close-icon-menu tmponhover"><i class="feather-x"></i></button>
+        <div class="logo-side">
+            <a href="/">
+                <img class="logo-light" src="assets/images/logo/logo.png" alt="Corporate Logo">
+                <img class="logo-dark" src="assets/images/logo/logo-dark.png" alt="Corporate Logo">
+            </a>
+        </div>
+        <div class="side-info">
+            <div class="contact-list">
+                <h4>Office Address</h4>
+                <p>Abuja<br> Nigeria</p>
+            </div>
+            <div class="contact-list">
+                <h4>Phone Number</h4>
+                <a href="tel:+8801712345678">+234 7056 434 701</a>
+               
+            </div>
+            <div class="contact-list">
+                <h4>Email Address</h4>
+                <a href="mailto:info@yourdomain.com">info@humanityempiregroup.com</a>
+                
+            </div>
+        </div>
+
+       
+
+        <ul class="social-icon social-default justify-content-start mt--30">
+            <li><a href="https://www.facebook.com/">
+                    <i class="feather-facebook"></i>
+                </a>
+            </li>
+            <li><a href="https://www.twitter.com/">
+                    <i class="feather-twitter"></i>
+                </a>
+            </li>
+            <li><a href="https://www.instagram.com/">
+                    <i class="feather-instagram"></i>
+                </a>
+            </li>
+            <li><a href="https://www.linkedin.com/">
+                    <i class="feather-linkedin"></i>
+                </a>
+            </li>
+        </ul>
+
+    </div>
+    <!-- sidebar desktop end -->
+
+
+    <!-- JS
+============================================ -->
+    <script src="assets/js/vendor/jquery.min.js" defer></script>
+    <script src="assets/js/vendor/bootstrap.min.js" defer></script>
+    <script src="assets/js/vendor/waypoint.min.js" defer></script>
+    <script src="assets/js/vendor/wow.min.js" defer></script>
+
+    <script src="assets/js/vendor/feather.min.js" defer></script>
+    <script src="assets/js/vendor/sal.min.js" defer></script>
+
+
+    <!-- gsap animation start -->
+    <script src="assets/js/plugins/gsap.js" defer></script>
+    <script src="assets/js/plugins/scrolltigger.js" defer></script>
+    <script src="assets/js/plugins/splittext.js" defer></script>
+    <!-- gsap animation end -->
+
+
+    <script src="assets/js/vendor/masonry.js" defer></script>
+    <script src="assets/js/vendor/imageloaded.js" defer></script>
+    <script src="assets/js/vendor/magnify.min.js" defer></script>
+    <script src="assets/js/vendor/lightbox.js" defer></script>
+    <script src="assets/js/vendor/slick.min.js" defer></script>
+    <script src="assets/js/vendor/easypie.js" defer></script>
+    <script src="assets/js/vendor/text-type.js" defer></script>
+    <script src="assets/js/vendor/jquery-one-page-nav.js" defer></script>
+
+    <script src="assets/js/plugins/smoothscroll.js" defer></script>
+
+    <script src="assets/js/plugins/odometer.js" defer></script>
+
+    <script src="assets/js/plugins/jaralax.js" defer></script>
+    <script src="assets/js/plugins/scroll-elements.js" defer></script>
+
+    <!-- Main JS -->
+    <script src="assets/js/main.js" defer></script>
+
+</body>
+
+
+</html>
